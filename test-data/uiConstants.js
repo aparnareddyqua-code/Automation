@@ -1,6 +1,5 @@
 module.exports = {
     urls: {
-        base: 'https://www.saucedemo.com',
         inventoryPattern: /inventory/,
         checkoutInfoPattern: /checkout-step-one/
     },

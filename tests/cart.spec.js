@@ -1,5 +1,5 @@
-const { test, expect } = require('../utils/test');
-const uiConstants = require('../utils/uiConstants');
+const { test, expect } = require('../fixtures/test');
+const uiConstants = require('../test-data/uiConstants');
 
 test.describe('Cart page', () => {
     test.beforeEach(async ({ loggedInProductPage }) => {
@@ -25,7 +25,7 @@ test.describe('Cart page', () => {
             .toHaveText(uiConstants.labels.continueShopping);
         await expect(cartPage.continueShoppingButton)
             .toHaveCSS('color', uiConstants.colors.continueShoppingText);
-        await expect(cartPage.continueShoppingButton)     
+        await expect(cartPage.continueShoppingButton)
             .toHaveCSS('background-color', uiConstants.colors.continueShoppingBackground);
         await expect(cartPage.checkoutButton).toHaveText(uiConstants.labels.checkout);
         await expect(cartPage.checkoutButton)

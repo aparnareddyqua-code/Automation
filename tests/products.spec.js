@@ -1,5 +1,5 @@
-const { test, expect } = require('../utils/test');
-const uiConstants = require('../utils/uiConstants');
+const { test, expect } = require('../fixtures/test');
+const uiConstants = require('../test-data/uiConstants');
 
 test.describe('Products page', () => {
     // Verify add/remove cart buttons render with the expected colors.

@@ -1,4 +1,4 @@
-const uiConstants = require('../utils/uiConstants');
+const uiConstants = require('../test-data/uiConstants');
 const productLocators = require('../locators/productLocators');
 
 class ProductPage {

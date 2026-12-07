@@ -4,7 +4,7 @@ const path = require('path');
 const LoginPage = require('../pages/LoginPage');
 const ProductPage = require('../pages/ProductPage');
 const CartPage = require('../pages/CartPage');
-const testData = require('./testData');
+const testData = require('../test-data/testData');
 
 const test = base.extend({
     loginPage: async ({ page }, use) => {

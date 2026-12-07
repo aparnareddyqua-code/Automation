@@ -1,4 +1,4 @@
-const uiConstants = require('../utils/uiConstants');
+const uiConstants = require('../test-data/uiConstants');
 const loginLocators = require('../locators/loginLocators');
 
 class LoginPage {
@@ -15,7 +15,7 @@ class LoginPage {
     }
 
     async navigate() {
-        await this.page.goto(uiConstants.urls.base);
+        await this.page.goto('/');
     }
 
     async login(user, pass) {

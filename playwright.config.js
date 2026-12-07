@@ -36,10 +36,16 @@ if (isTestRun) {
 module.exports = defineConfig({
     testDir: './tests',
     workers: 1,
+    retries: process.env.CI ? 1 : 0,
+    timeout: 30_000,
+    expect: {
+        timeout: 5_000
+    },
     outputDir: outputFolder,
     reporter: [['html', { outputFolder: htmlReportFolder, open: 'never' }]],
     use: {
-        channel: 'chrome',
+        baseURL: process.env.BASE_URL || 'https://www.saucedemo.com',
+        browserName: 'chromium',
         launchOptions: { slowMo },
         video: 'on',
         trace: 'retain-on-failure'

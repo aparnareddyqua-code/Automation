@@ -1,6 +1,6 @@
-const { test, expect } = require('../utils/test');
-const testData = require('../utils/testData');
-const uiConstants = require('../utils/uiConstants');
+const { test, expect } = require('../fixtures/test');
+const testData = require('../test-data/testData');
+const uiConstants = require('../test-data/uiConstants');
 
 test.describe('Login page', () => {
     // Start each isolated login test on the login page.
