@@ -1,0 +1,11 @@
+{
+  "name": "e2e-playwright-tests",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed --workers=1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
